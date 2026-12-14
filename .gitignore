@@ -1,0 +1,19 @@
+# OpenTofu / Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Local environment files
+.env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db
