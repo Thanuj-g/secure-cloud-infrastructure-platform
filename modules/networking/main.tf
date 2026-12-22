@@ -10,3 +10,13 @@ resource "aws_subnet" "public" {
     Project     = "secure-cloud-infrastructure-platform"
   }
 }
+
+resource "aws_internet_gateway" "main" {
+  vpc_id = var.vpc_id
+
+  tags = {
+    Name        = "company-internet-gateway"
+    Environment = var.environment
+    Project     = "secure-cloud-infrastructure-platform"
+  }
+}
