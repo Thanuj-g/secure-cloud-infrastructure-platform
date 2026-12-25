@@ -13,6 +13,11 @@ variable "availability_zone" {
   type        = string
 }
 
+variable "second_availability_zone" {
+  description = "AWS availability zone for the second public subnet"
+  type        = string
+}
+
 variable "environment" {
   description = "Deployment environment name"
   type        = string
@@ -20,5 +25,10 @@ variable "environment" {
 
 variable "private_subnet_cidr" {
   description = "CIDR block for the private subnet"
+  type        = string
+}
+
+variable "second_public_subnet_cidr" {
+  description = "CIDR block for the second public subnet"
   type        = string
 }

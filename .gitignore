@@ -10,6 +10,10 @@ crash.*.log
 *.tfvars
 *.tfvars.json
 
+# Python virtual environments
+.venv/
+venv/
+
 # Local environment files
 .env
 .env.*
